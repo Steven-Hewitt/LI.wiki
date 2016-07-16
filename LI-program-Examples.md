@@ -79,6 +79,6 @@ Truth Machine (print 0 and terminate on "0" input, print 1 forever on "1" input)
 
     @LP
 
-Stock Time Machine
+Stock Time Machine http://codegolf.stackexchange.com/questions/85469/stock-time-machine
 
     )-C
