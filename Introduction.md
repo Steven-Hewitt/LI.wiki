@@ -2,7 +2,7 @@
 
 LI is a (mostly) functional programming language based off of LISP, particularly built for code golfing.   It's currently in extreme infancy, and the interpreter will probably migrate languages.
 
-LI programs are understood by the interpreter as lambda expressions with one input of some form called `i`.  (Additional inputs can be passed to LI programs by packaging the inputs into lists of input expressions.)  Every function in LI has a fixed arity, which eliminates the need for explicitly-defined lists;  this allows for some commands to change or extend lists at runtime, particularly the duplicate and triplicate operators (`.` and `:` respectively).
+LI programs are understood by the interpreter as lambda expressions with one input of some form called `i`.  (Additional inputs can be passed to LI programs by packaging the inputs into lists of input expressions.)  Every function in LI has a fixed arity, which eliminates the need for explicitly-defined lists;  this allows for some functions to change or extend lists at runtime, particularly the duplicate and triplicate operators (`.` and `:` respectively).
 
 ## 1.1 I'm interested!  How do I start?
 
