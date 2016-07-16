@@ -40,9 +40,10 @@ Each function noted here is one character, followed by the accepted parameters i
 1. `S` (string string) - split arg2 on arg1
 1. `T` () - current time (as a list of year, month, day, hours, minutes, seconds)
 1. `u` (*...) - null (always returns no value and is equal to no value)
+1. `U` (list any) - search (returns first list index that contains the second parameter or boolean "False")
 1. `w` (number) - wait argument milliseconds
-1. `W` () - current weekday (integer from 0 to 6)
-1. `X` (int) - range
+1. `W` () - current weekday (integer from `0` to `6`)
+1. `X` (int) - range (`0` to `int - 1`)
 1. `y` (number) - decrement
 1. `Y` (number) - increment
 1. `+` (number number*...) - sum
@@ -79,6 +80,7 @@ Each function noted here is one character, followed by the accepted parameters i
 1. `)` (func list (of list)*...) - maximum-map-from-list
 1. `(` (func list (of list)*...) - minimum-map-from-list
 1. `~` (list) - reverse
+1. `~` (int) - invert (equivalent to `-0`)
 1. `\` (*) - character literal 
 1. `"..."` - string literal (\" for double quotes inside strings and other escape sequences are as usual. Implicitly ends string if needed)
 1. `'...'` - number literal (longer than one digit)
