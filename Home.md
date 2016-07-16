@@ -1,1 +1,5 @@
-Welcome to the LI wiki!
+Get introduced to LI!
+
+Or, if you already know things about LI, look at the current library of functions [here](https://github.com/Steven-Hewitt/LI/wiki/Functions)!
+
+
