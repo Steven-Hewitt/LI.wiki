@@ -1,4 +1,4 @@
-# 2 List of functions
+# 2. List of functions
 
 Each function noted here is one character, followed by the accepted parameters in parenthesis, followed by a dash `-` and its use.  As this is a preliminary list, objects are subject to change.
 
