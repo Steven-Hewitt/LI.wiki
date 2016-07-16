@@ -8,9 +8,13 @@ LI programs are understood by the interpreter as lambda expressions with one inp
 
 Great! Let's go through a couple of examples of LI programs and walk through what they do.  The obvious place to start is with "Hello, World!", as that's the first program many programmers create as their first language.
 
+### 1.1.1 Hello, World!
+
     "Hello, World!
 
-That's it.  To some who have studied other golfing languages (such as Pyth), this may look familiar.  LI automatically fills in missing arguments for you with a default argument, and the function `"` must be ended with another `"`, so LI automatically fills that argument in.  
+That's it.  To some who have studied other golfing languages (such as Pyth), this may look familiar.  LI automatically fills in missing arguments for you with a default argument, and the function `"` must be ended with another `"`, so LI automatically fills that argument in.   In addition, the result of the function is returned by the implied lambda surrounding an LI program, which prints such output to the standard output stream.
 
-   
+Now let's try out some math.
+
+### 1.1.2    
 
