@@ -8,7 +8,7 @@ LI programs are understood by the interpreter as lambda expressions with one inp
 
 Great! Let's go through a couple of examples of LI programs and walk through what they do.  The obvious place to start is with "Hello, World!", as that's the first program many programmers create as their first language.
 
-### 1.1.1 Hello, World!
+### 1.1.1 Hello, World! (13 bytes)
 
     "Hello, World!
 
@@ -16,5 +16,38 @@ That's it.  To some who have studied other golfing languages (such as Pyth), thi
 
 Now let's try out some math.
 
-### 1.1.2    
+### 1.1.2 Adding!
 
+    +22
+
+Just as in LISP, LI uses prefix notation for operators (which are, of course, more functions).  Note that there's no separator between the two `2`s: `2` (and all single-digit characters) are as much functions as everything else (returning their numeric value), and as such are single characters.  If we want to add multi-digit numbers, we need to use the `'` number literal builder:
+
+### 1.1.3 Adding (numbers higher than 9!)
+
+    +2'10
+
+or
+
+    +'10'2
+
+or
+
+    +'10"10
+
+Just like with our `"Hello, World!`, we don't need to close the number literal building function with another `'` if it's the last argument.  We need to close it in the second variation, though; we don't want to interpret it as `102`.  If multiple multi-digit numbers are next to each other, LI is smart enough to interpret a double quote as two single quotes, allowing the last variation to function as intended and output `20`.  
+
+The functions `-`, `m` (since `*` is defined as a separate function), and `/` are defined in more or less the same way.
+
+Once we have math, we can start to have user interaction.
+
+### 1.1.4 Input
+
+    *i2
+
+    *2+3
+
+Remember, all LI programs are lambda functions.  As a function, it takes an input (which, by default, is called `i`) which can be accessed throughout the program.  The first example, for example, doubles the input and returns the result.
+
+So how is the second program interactable?  In fact, how does it compile?  LI is a prefix-notation language, so the program is equivalent to the infix version `(2 * (3 + ))`.  `3 +`...?  This is an example of another implicit default argument, which in this case is the input.  In pre-processing, LI expands the second program to `*2+3i`, which is slightly clearer.
+
+Now let's talk control flow.
