@@ -1,4 +1,4 @@
-This is more just a dumpster for the sample programs I wrote as I was defining the language.  
+This is more or less just a dumpster for the sample programs I wrote as I was defining the language.  
 
 http://codegolf.stackexchange.com/questions/84712/print-a-bunch-of-uninteresting-numbers
 
@@ -39,7 +39,7 @@ Input is a truthy-falsy value followed by a string:
       S	                 Split
        \n                on newline
          ?_ai            if(?) not the first p(a)rt of the (i)nput:
-	     ~ d           reverse the second part of the input (i implied)
+             ~ d           reverse the second part of the input (i implied)
               .          duplicate the second part of the input as two parameters (only one used for ~)
                          else:
               .           (the duplicated `di` is used for the else)
