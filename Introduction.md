@@ -51,3 +51,5 @@ Remember, all LI programs are lambda functions.  As a function, it takes an inpu
 So how is the second program interactable?  In fact, how does it compile?  LI is a prefix-notation language, so the program is equivalent to the infix version `(2 * (3 + ))`.  `3 +`...?  This is an example of another implicit default argument, which in this case is the input.  In pre-processing, LI expands the second program to `*2+3i`, which is slightly clearer.
 
 Now let's talk control flow.
+
+[Actually, since I don't have that written up yet I just have a bunch of sample programs. Sorry!](https://github.com/Steven-Hewitt/LI/wiki/LI-program-Examples)
