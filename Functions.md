@@ -18,6 +18,8 @@ Each function noted here is one character, followed by the accepted parameters i
 1. `f` (list) - flatten
 1. `f` (number) - floor (casts to int)
 1. `F` (func list*...) - foldl
+1. `g` (func) - force execution (executes the function with its arguments even when the function literal would have been returned)
+1. `G` (func) - force function literal
 1. `i` - input variable (implicitly fills end of string if extra parameters are needed)
 1. `I` (list) - condense (returns a number that contains the numbers from the list's digits in the same order)
 1. `j` - returns the input variable for implicit inner lambdas
@@ -100,20 +102,16 @@ Each function noted here is one character, followed by the accepted parameters i
 
 #2-byte functions
 
-1. `ǀ` [U+01C0] (number number) - Custom Fibonacci Sequence
+1. `ǀ` (number number) [U+01C0] - Custom Fibonacci Sequence
 1. `ǁ` [U+01C1] - 1, 1 Fibonacci Sequence
 1. `ǂ` [U+01C2] - Triangular Numbers
-1. `ǃ` [U+01C3] (int) - Collatz List (for a given starting point)
+1. `ǃ` (int) [U+01C3] - Collatz List (for a given starting point)
 1. `Ǆ` [U+01C4] - Collatz Steps sequence
-1. `ǅ` [U+01C5] - 
-
-ǆ 	LATIN SMALL LETTER DZ WITH CARON (U+01C6) 	c786
-
-Ǉ 	LATIN CAPITAL LETTER LJ (U+01C7) 	c787
-
-ǈ 	LATIN CAPITAL LETTER L WITH SMALL LETTER J (U+01C8) 	c788
-
-ǉ 	LATIN SMALL LETTER LJ (U+01C9) 	c789
+1. `ǅ` (int) [U+01C5] - Regular n-polygonal numbers 
+1. `ǆ` (int) [U+01C6] - Regular n-pyramidal numbers
+1. `Ǉ` [U+01C7] - [Number of divisors sequence](http://oeis.org/A000005)
+1. `ǈ` [U+01C8] - Prime numbers sequence
+1. `ǉ` [U+01C9] - [`mfmλj*^j2ǈ`](http://oeis.org/A000006)
 
 Ǌ 	LATIN CAPITAL LETTER NJ (U+01CA) 	c78a
 
