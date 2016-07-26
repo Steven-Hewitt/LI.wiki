@@ -71,7 +71,7 @@ Each function noted here is one character, followed by the accepted parameters i
 1. `!` (integer) - factorial
 1. `!` (list (of list)) - transpose
 1. `[`  (list*...) - any
-1. `]`  (list*...) - all ([ and ] change the current lambda's output type by wrapping it with another lambda, replacing the [] itself (and its argument) with an input variable, and then calling the current lambda with each of the data in the list argument to [].  More than one in a single lambda is a compiler error.)
+1. `]`  (list*...) - all
 1. `{` (any list*...) - in
 1. `}` (any list*...) - not in
 1. `>` (number number) - greater than
