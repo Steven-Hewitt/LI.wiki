@@ -38,11 +38,11 @@ I should note which of these are currently implemented:  Those that are implemen
 1. `q` () - quine (returns the source code for the top-level λ)
 1. `r` (string string) - regex match (returns truthy regresult if matched, or false if not)
 1. `r` (list int) - value at int position in list (because of implicit casting, works for strings as well)
-1. `R` (any*...) - **recurse (call current lambda function with these parameters.**  If more than one argument, implicit build-list the arguments.)
+1. `R` (any\*...) - **recurse** **(call current lambda function with these parameters.**  If more than one argument, implicit build-list the arguments.)
 1. `s` (list func*func) - sort (list sorted by func which takes two arguments and outputs truthy falsy value, may have two functions in which case the second one outputs a key to use) 
 1. `S` (string string) - split arg2 on arg1
 1. `T` () - current time (as a list of year, month, day, hours, minutes, seconds)
-1. `u` (*...) - null (always returns no value and is equal to no value)
+1. `u` (\*...) - null (always returns no value and is equal to no value)
 1. `U` (list any) - search (returns first list index that contains the second parameter or boolean "False")
 1. `V` (number) - Variations of "Hello World"
 1. `w` (number) - wait argument milliseconds
@@ -51,17 +51,17 @@ I should note which of these are currently implemented:  Those that are implemen
 1. `y` (number) - **decrement**
 1. `Y` (number) - **increment**
 1. `z` (sequence integer) - first integer values from the given sequence
-1. `+` (number number*...) - **sum**
-1. `+` (list list*...) - append
+1. `+` (number number\*...) - **sum**
+1. `+` (list list\*...) - append
 1. `.` (any) - **duplicate (.x is equivalent to \*xx\*)**
 1. `:` (any) - triplicate (:x is equivalent to \*xxx\*)
 1. `,` (list) - params from list
-1. `-` (number number*...) - **difference**
+1. `-` (number number\*...) - **difference**
 1. `_` (boolean) - *negate**
 1. `_` (list) - empty?
 1. `_` (number) - **zero?**
 1. `=` (any any) - equal?
-1. `/` (number number*...) - **divide**
+1. `/` (number number\*...) - **divide**
 1. `/` (list list) - intersection
 1. `/` (number list) - n-step
 1. `%` (number number) - modulus
