@@ -43,6 +43,7 @@ Each function noted here is one character, followed by the accepted parameters i
 1. `T` () - current time (as a list of year, month, day, hours, minutes, seconds)
 1. `u` (*...) - null (always returns no value and is equal to no value)
 1. `U` (list any) - search (returns first list index that contains the second parameter or boolean "False")
+1. `V` (number) - Variations of "Hello World"
 1. `w` (number) - wait argument milliseconds
 1. `W` () - current weekday (integer from `0` to `6`)
 1. `X` (int) - range (`0` to `int - 1`)
