@@ -26,9 +26,6 @@ Infinite Loop
 
     R
 
-Infinite Loop (non-recursive)
-
-    L
 
 ASCII art reflection (http://codegolf.stackexchange.com/questions/85363/ascii-art-reflection)
 
