@@ -85,4 +85,4 @@ Stock Time Machine http://codegolf.stackexchange.com/questions/85469/stock-time-
 
 Juggler Sequence
 
-   ?yPiRf^i+h%i2
+    ?yPiRf^i+h%i2
