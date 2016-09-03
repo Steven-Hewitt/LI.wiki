@@ -25,8 +25,7 @@ I should note which of these are currently implemented:  Those that are implemen
 1. `I` (list) - condense (returns a number that contains the numbers from the list's digits in the same order)
 1. `j` - returns the input variable for implicit inner lambdas
 1. `l` () - empty list
-1. `λ` (i*func)- lambda 
-1. `L` (func func any*...) - loop (runs the first func with the parameter(s) at the end/the return value(s) from the last iteration until the second func returns false when given the output from the first func.  If the second parameter is not a function, loops infinitely.)
+1. `L` (i*func)- lambda 
 1. `m` (func list*...) - map
 1. `M` (number number\*...) - **multiply**
 1. `M` (list list) - Cartesian product (list of lists)
