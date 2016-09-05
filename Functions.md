@@ -21,6 +21,7 @@ I should note which of these are currently implemented:  Those that are implemen
 1. `F` (func list*...) - foldl
 1. `g` (func) - force execution (executes the function with its arguments even when the function literal would have been returned)
 1. `G` (func) - force function literal
+1. `h` (int) - halve
 1. `i` - **input variable (implicitly fills end of string if extra parameters are needed)**
 1. `I` (list) - condense (returns a number that contains the numbers from the list's digits in the same order)
 1. `j` - returns the input variable for implicit inner lambdas
